@@ -208,12 +208,12 @@ Distance is calculated using the **Haversine Formula** for accurate GPS-based di
 * <img width="960" height="433" alt="Screenshot 2026-06-23 132804" src="https://github.com/user-attachments/assets/06bebebf-ff01-4ad2-a969-ab9b18862c8b" />
 
 
-Git Repo - https://github.com/Pruthviraj-01/Smart-Waste-Management-System-Main.git
+Git Repo - https://github.com/AjitPawar01/Smart_Waste_Management.git
 
-Demo Video- https://drive.google.com/file/d/1OwLa97n2w0KFCPWFcfSKB_4p0ZOPHL4q/view?usp=sharing 
+Demo Video- https://drive.google.com/file/d/1epzvjukUCt2QuqAMEYr7UQWD4w4UI6dO/view?usp=drive_link
 
 ## 👤 Author
 
-**Your Name**
+Ajit Shankar Pawar
 Final Year Project — IoT / Smart Cities / Web Development
-SmartInternz Externship Program — 2024
+SmartInternz Externship Program — 2026
